@@ -12,3 +12,11 @@ Here, the isBroken() method checks if any of the threads got interrupted during 
 
 **BlockingQueue**: In asynchronous programming, one of the most common integration patterns is the producer-consumer pattern. The java.util.concurrent package comes with a data-structure know as BlockingQueue – which can be very useful in these async scenarios.
 
+**DelayQueue** is an infinite-size blocking queue of elements where an element can only be pulled if it's expiration time (known as user defined delay) is completed. Hence, the topmost element (head) will have the most amount delay and it will be polled last.
+
+**Lock** is a utility for blocking other threads from accessing a certain segment of code, apart from the thread that's executing it currently.
+The main difference between a Lock and a Synchronized block is that synchronized block is fully contained in a method; however, we can have Lock API’s lock() and unlock() operation in separate methods.
+
+**Phaser** is a more flexible solution than CyclicBarrier and CountDownLatch – used to act as a reusable barrier on which the dynamic number of threads need to wait before continuing execution. We can coordinate multiple phases of execution, reusing a Phaser instance for each program phase.
+
+REFERENCE: https://www.baeldung.com/java-util-concurrent
